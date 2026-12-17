@@ -1,0 +1,41 @@
+---
+---
+:root {
+  /* ACE yellow for default background color in Bootstrap. */
+  --bs-bg-1: #ffcb33;
+  --bs-theme-fg: black;
+  --bs-theme-fg-emphasis: black;
+  --bs-card-cap-color: black;
+}
+
+.navbar .btn-icon {
+  --bs-btn-color: black;
+}
+
+dialog.drawer[open] a {
+  --bs-theme-fg: var(--bs-navbar-active-color);
+  --bs-theme-fg-emphasis: var(--bs-nav-link-hover-color);
+}
+
+body {
+  padding-bottom: 9rem;
+}
+a.price-tag {
+  margin-block-start: 5rem;
+  margin-block-end: 2rem;
+  left: auto;
+  right: 2rem;
+  border-radius: 50%;
+  width: 7.5rem;
+  height: 7.5rem;
+  rotate: -15deg;
+  text-align: center;
+  padding-top: 1.5rem;
+  background: var(--bs-bg-1);
+  color: var(--bs-theme-fg);
+}
+
+a.price-tag .price-value {
+  font-size: 1.7rem;
+  line-height: 0.5rem;
+}
